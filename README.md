@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello Guys! My Name is Teng Chantola👋
 
 <!--
 **Tengchantola/Tengchantola** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
